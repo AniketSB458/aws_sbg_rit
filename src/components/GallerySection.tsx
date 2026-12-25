@@ -64,12 +64,12 @@ export function GallerySection() {
           </p>
         </motion.div>
 
-        {/* Responsive Bento / Masonry Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 auto-rows-[240px]">
+        {/* Responsive 2-Col Mobile / Bento Grid */}
+        <div className="grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-5 auto-rows-[160px] sm:auto-rows-[240px]">
           {galleryItems.map((item, index) => {
             const spanClass =
               item.span === 'wide'
-                ? 'sm:col-span-2 lg:col-span-2'
+                ? 'col-span-2 lg:col-span-2'
                 : item.span === 'tall'
                   ? 'sm:row-span-2'
                   : '';
@@ -98,17 +98,17 @@ export function GallerySection() {
                   aria-hidden="true"
                   className="absolute inset-0 bg-gradient-to-t from-[#050914]/90 via-[#050914]/25 to-transparent opacity-85 group-hover:opacity-95 transition-opacity"
                 />
-                <div className="absolute top-3.5 right-3.5 w-8 h-8 rounded-full glass-pill flex items-center justify-center text-white opacity-0 group-hover:opacity-100 transition-opacity">
-                  <Maximize2 className="w-3.5 h-3.5" aria-hidden="true" />
+                <div className="absolute top-3 right-3 sm:top-3.5 sm:right-3.5 w-7 h-7 sm:w-8 sm:h-8 rounded-full glass-pill flex items-center justify-center text-white opacity-0 group-hover:opacity-100 transition-opacity">
+                  <Maximize2 className="w-3 h-3 sm:w-3.5 sm:h-3.5" aria-hidden="true" />
                 </div>
-                <div className="absolute bottom-4 left-4 right-4">
+                <div className="absolute bottom-3 left-3 right-3 sm:bottom-4 sm:left-4 sm:right-4">
                   <span
-                    className="block text-[11px] font-semibold uppercase tracking-wider text-[#38BDF8] mb-0.5"
+                    className="block text-[9.5px] sm:text-[11px] font-semibold uppercase tracking-wider text-[#38BDF8] mb-0.5 truncate"
                     style={{ fontFamily: 'var(--font-mono)' }}
                   >
                     {item.category}
                   </span>
-                  <h3 className="font-display text-base sm:text-lg font-bold text-[#F8FAFC]">
+                  <h3 className="font-display text-xs sm:text-lg font-bold text-[#F8FAFC] leading-snug">
                     {item.title}
                   </h3>
                 </div>

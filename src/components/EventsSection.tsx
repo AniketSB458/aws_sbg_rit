@@ -88,7 +88,7 @@ export function EventsSection() {
             </p>
           </div>
         ) : (
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="grid grid-cols-2 gap-3 sm:gap-6">
             {filteredEvents.map((event, index) => (
               <motion.article
                 key={event.id}
@@ -102,7 +102,7 @@ export function EventsSection() {
                 }}
                 className="group glass-card glass-card-hover overflow-hidden flex flex-col"
               >
-                <div className="relative h-52 sm:h-60 overflow-hidden bg-[#050914]">
+                <div className="relative h-32 sm:h-52 md:h-60 overflow-hidden bg-[#050914]">
                   <img
                     src={event.image}
                     alt={event.title}
@@ -113,47 +113,47 @@ export function EventsSection() {
                     aria-hidden="true"
                     className="absolute inset-0 bg-gradient-to-t from-[#0A1220] via-[#0A1220]/30 to-transparent"
                   />
-                  <div className="absolute top-4 left-4 flex items-center gap-2">
-                    <span className="glass-pill px-3 py-1 rounded-full text-xs font-semibold text-[#FF9900]">
+                  <div className="absolute top-2.5 left-2.5 sm:top-4 sm:left-4 flex flex-wrap items-center gap-1.5 sm:gap-2">
+                    <span className="glass-pill px-2 py-0.5 sm:px-3 sm:py-1 rounded-full text-[10px] sm:text-xs font-semibold text-[#FF9900]">
                       {event.category}
                     </span>
                     {event.isPlaceholder ? (
-                      <span className="glass-pill px-2.5 py-1 rounded-full text-[11px] font-medium text-[#38BDF8]">
+                      <span className="glass-pill px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-full text-[10px] sm:text-[11px] font-medium text-[#38BDF8]">
                         Coming Soon
                       </span>
                     ) : null}
                   </div>
                 </div>
 
-                <div className="p-6 flex-1 flex flex-col justify-between">
+                <div className="p-3.5 sm:p-6 flex-1 flex flex-col justify-between">
                   <div>
-                    <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-[#A7B3C5] mb-3" style={{ fontFamily: 'var(--font-mono)' }}>
-                      <span className="inline-flex items-center gap-1.5">
-                        <Calendar className="w-3.5 h-3.5 text-[#38BDF8]" aria-hidden="true" />
+                    <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[10.5px] sm:text-xs text-[#A7B3C5] mb-2 sm:mb-3" style={{ fontFamily: 'var(--font-mono)' }}>
+                      <span className="inline-flex items-center gap-1">
+                        <Calendar className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-[#38BDF8]" aria-hidden="true" />
                         {event.date}
                       </span>
-                      <span className="inline-flex items-center gap-1.5">
+                      <span className="hidden sm:inline-flex items-center gap-1.5">
                         <MapPin className="w-3.5 h-3.5 text-[#FF9900]" aria-hidden="true" />
                         {event.location}
                       </span>
                     </div>
 
-                    <h3 className="font-display text-xl font-bold text-[#F8FAFC] mb-2">
+                    <h3 className="font-display text-sm sm:text-xl font-bold text-[#F8FAFC] mb-1.5 sm:mb-2 leading-snug">
                       {event.title}
                     </h3>
-                    <p className="text-sm text-[#A7B3C5] leading-relaxed mb-5">
+                    <p className="text-[11.5px] sm:text-sm text-[#A7B3C5] leading-relaxed mb-3 sm:mb-5 line-clamp-3 sm:line-clamp-none">
                       {event.shortDescription}
                     </p>
                   </div>
 
-                  <div className="pt-4 border-t border-white/10 flex items-center justify-between">
+                  <div className="pt-2.5 sm:pt-4 border-t border-white/10 flex items-center justify-between">
                     <button
                       type="button"
                       onClick={() => setActiveEvent(event)}
-                      className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#FF9900] hover:text-[#FFB84D] transition-colors"
+                      className="inline-flex items-center gap-1 sm:gap-1.5 text-xs sm:text-sm font-semibold text-[#FF9900] hover:text-[#FFB84D] transition-colors"
                     >
                       <span>View Details</span>
-                      <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
+                      <ArrowUpRight className="w-3.5 h-3.5 sm:w-4 sm:h-4" aria-hidden="true" />
                     </button>
                   </div>
                 </div>

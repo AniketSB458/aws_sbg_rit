@@ -59,9 +59,9 @@ export function StatsSection() {
     >
       <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
         <div
-          className={`grid grid-cols-1 sm:grid-cols-2 ${
+          className={`grid grid-cols-2 ${
             confirmedStats.length >= 4 ? 'lg:grid-cols-4' : 'lg:grid-cols-3'
-          } gap-5`}
+          } gap-3 sm:gap-5`}
         >
           {confirmedStats.map((stat, index) => (
             <motion.div

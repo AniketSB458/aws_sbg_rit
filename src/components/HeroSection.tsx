@@ -283,7 +283,7 @@ export function HeroSection() {
             </motion.div>
           </motion.div>
 
-          {/* Right Column: Layered Glassmorphism Cloud Visual & Floating Cards */}
+          {/* Right Column: Layered Glassmorphism Cloud Visual & Floating Cards (Desktop) */}
           <motion.div
             initial={prefersReducedMotion ? false : { opacity: 0, scale: 0.96 }}
             animate={{ opacity: 1, scale: 1 }}
@@ -422,7 +422,7 @@ export function HeroSection() {
               </div>
 
               {/* Floating Glass Card 4: Bottom Left */}
-              <div className="glass-card animate-float-delayed absolute bottom-2 left-0 z-10 p-3.5 w-[192px]">
+              <div className="glass-card animate-float-delayed bottom-2 left-0 absolute z-10 p-3.5 w-[192px]">
                 <div className="flex items-center gap-2.5 mb-1.5">
                   <div className="w-8 h-8 rounded-lg bg-[#FF9900]/15 border border-[#FF9900]/35 flex items-center justify-center shrink-0">
                     <Terminal className="w-4 h-4 text-[#FF9900]" aria-hidden="true" />
@@ -435,6 +435,57 @@ export function HeroSection() {
               </div>
             </div>
           </motion.div>
+
+          {/* Mobile 2x2 Glass Card Grid */}
+          <div className="grid grid-cols-2 gap-3 md:hidden mt-2">
+            <div className="glass-card p-3.5">
+              <div className="flex items-center gap-2 mb-1.5">
+                <div className="w-7 h-7 rounded-lg bg-[#FF9900]/15 border border-[#FF9900]/35 flex items-center justify-center shrink-0">
+                  <Cloud className="w-3.5 h-3.5 text-[#FF9900]" aria-hidden="true" />
+                </div>
+                <span className="text-xs font-bold text-[#F8FAFC]">Cloud Native</span>
+              </div>
+              <p className="text-[11px] text-[#A7B3C5] leading-snug">
+                Hands-on labs, architectures &amp; real deployments.
+              </p>
+            </div>
+
+            <div className="glass-card p-3.5">
+              <div className="flex items-center gap-2 mb-1.5">
+                <div className="w-7 h-7 rounded-lg bg-[#38BDF8]/15 border border-[#38BDF8]/35 flex items-center justify-center shrink-0">
+                  <Cpu className="w-3.5 h-3.5 text-[#38BDF8]" aria-hidden="true" />
+                </div>
+                <span className="text-xs font-bold text-[#F8FAFC]">AI &amp; Serverless</span>
+              </div>
+              <p className="text-[11px] text-[#A7B3C5] leading-snug">
+                Exploring modern cloud &amp; GenAI workflows.
+              </p>
+            </div>
+
+            <div className="glass-card p-3.5">
+              <div className="flex items-center gap-2 mb-1.5">
+                <div className="w-7 h-7 rounded-lg bg-[#FF9900]/15 border border-[#FF9900]/35 flex items-center justify-center shrink-0">
+                  <Terminal className="w-3.5 h-3.5 text-[#FF9900]" aria-hidden="true" />
+                </div>
+                <span className="text-xs font-bold text-[#F8FAFC]">Real Projects</span>
+              </div>
+              <p className="text-[11px] text-[#A7B3C5] leading-snug">
+                From campus prototypes to live cloud apps.
+              </p>
+            </div>
+
+            <div className="glass-card p-3.5">
+              <div className="flex items-center gap-2 mb-1.5">
+                <div className="w-7 h-7 rounded-lg bg-[#38BDF8]/15 border border-[#38BDF8]/35 flex items-center justify-center shrink-0">
+                  <Globe className="w-3.5 h-3.5 text-[#38BDF8]" aria-hidden="true" />
+                </div>
+                <span className="text-xs font-bold text-[#F8FAFC]">Student Builders</span>
+              </div>
+              <p className="text-[11px] text-[#A7B3C5] leading-snug">
+                Peer-led workshops across RIT departments.
+              </p>
+            </div>
+          </div>
         </div>
       </div>
     </section>

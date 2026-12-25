@@ -251,9 +251,14 @@ export function Footer() {
             <span aria-hidden="true" className="text-white/25">
               ·
             </span>
-            <span className="text-[#F8FAFC]/85 font-medium">
+            <a
+              href="https://www.linkedin.com/in/aniketsb458"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-[#F8FAFC]/85 font-medium hover:text-[#FF9900] underline decoration-white/20 hover:decoration-[#FF9900] underline-offset-4 transition-colors"
+            >
               Website by 458TM &amp; Triquetrus
-            </span>
+            </a>
           </div>
 
           <button

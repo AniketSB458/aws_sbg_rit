@@ -87,7 +87,7 @@ export function AboutSection() {
           </div>
         </motion.div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-5">
           {PILLARS.map((pillar, index) => {
             const Icon = pillar.icon;
             return (
@@ -101,29 +101,29 @@ export function AboutSection() {
                   delay: prefersReducedMotion ? 0 : index * 0.08,
                   ease: [0.16, 1, 0.3, 1],
                 }}
-                className={`group glass-card glass-card-hover p-6 flex flex-col justify-between ${pillar.borderAccent}`}
+                className={`group glass-card glass-card-hover p-4 sm:p-6 flex flex-col justify-between ${pillar.borderAccent}`}
               >
                 <div>
-                  <div className="flex items-center justify-between mb-6">
+                  <div className="flex items-center justify-between mb-4 sm:mb-6">
                     <span
-                      className={`text-sm font-bold tracking-wider ${pillar.accent}`}
+                      className={`text-xs sm:text-sm font-bold tracking-wider ${pillar.accent}`}
                       style={{ fontFamily: 'var(--font-mono)' }}
                     >
                       {pillar.number}
                     </span>
-                    <div className="w-10 h-10 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center group-hover:bg-white/10 transition-colors">
-                      <Icon className={`w-5 h-5 ${pillar.accent}`} aria-hidden="true" />
+                    <div className="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center group-hover:bg-white/10 transition-colors">
+                      <Icon className={`w-4 h-4 sm:w-5 sm:h-5 ${pillar.accent}`} aria-hidden="true" />
                     </div>
                   </div>
-                  <h3 className="font-display text-xl font-bold text-[#F8FAFC] mb-2.5">
+                  <h3 className="font-display text-base sm:text-xl font-bold text-[#F8FAFC] mb-1.5 sm:mb-2.5">
                     {pillar.title}
                   </h3>
-                  <p className="text-sm text-[#A7B3C5] leading-relaxed">
+                  <p className="text-xs sm:text-sm text-[#A7B3C5] leading-relaxed">
                     {pillar.description}
                   </p>
                 </div>
 
-                <div className="mt-6 pt-4 border-t border-white/8 flex items-center justify-between text-[11px] uppercase tracking-widest text-[#A7B3C5]/70" style={{ fontFamily: 'var(--font-mono)' }}>
+                <div className="mt-4 sm:mt-6 pt-3 sm:pt-4 border-t border-white/8 flex items-center justify-between text-[10px] sm:text-[11px] uppercase tracking-widest text-[#A7B3C5]/70" style={{ fontFamily: 'var(--font-mono)' }}>
                   <span>RIT Builders</span>
                   <span className={pillar.accent}>0{index + 1}</span>
                 </div>

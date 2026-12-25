@@ -106,7 +106,7 @@ export function DomainsSection() {
           </p>
         </motion.div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-4">
           {LEARNING_DOMAINS.map((domain, index) => {
             const Icon = domain.icon;
             return (
@@ -120,16 +120,16 @@ export function DomainsSection() {
                   delay: prefersReducedMotion ? 0 : index * 0.04,
                   ease: [0.16, 1, 0.3, 1],
                 }}
-                className="group glass-card glass-card-hover p-5 flex flex-col justify-between"
+                className="group glass-card glass-card-hover p-3.5 sm:p-5 flex flex-col justify-between"
               >
                 <div>
-                  <div className="w-11 h-11 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center mb-4 group-hover:scale-105 group-hover:border-[#FF9900]/40 transition-all">
-                    <Icon className={`w-5 h-5 ${domain.accent}`} aria-hidden="true" />
+                  <div className="w-9 h-9 sm:w-11 sm:h-11 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center mb-3 sm:mb-4 group-hover:scale-105 group-hover:border-[#FF9900]/40 transition-all">
+                    <Icon className={`w-4 h-4 sm:w-5 sm:h-5 ${domain.accent}`} aria-hidden="true" />
                   </div>
-                  <h3 className="text-[15px] font-bold text-[#F8FAFC] mb-1">
+                  <h3 className="text-sm sm:text-[15px] font-bold text-[#F8FAFC] mb-1 leading-snug">
                     {domain.name}
                   </h3>
-                  <p className="text-xs text-[#A7B3C5] leading-relaxed">
+                  <p className="text-[11.5px] sm:text-xs text-[#A7B3C5] leading-relaxed">
                     {domain.subtitle}
                   </p>
                 </div>
