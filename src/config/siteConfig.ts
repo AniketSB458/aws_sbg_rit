@@ -38,6 +38,7 @@ export interface SiteConfig {
   officialContacts: {
     instagramUrl: string | null;
     clubEmail: string | null;
+    linkedinUrl?: string | null;
   };
   /**
    * Confirmed stable production landing URL (e.g. custom RIT domain, Vercel URL, or Cloudflare Worker URL).
@@ -64,6 +65,7 @@ export const siteConfig: SiteConfig = {
   officialContacts: {
     instagramUrl: 'https://www.instagram.com/aws_sbg_rit/',
     clubEmail: 'awssbg@ritindia.edu',
+    linkedinUrl: null,
   },
   canonicalSiteUrl: 'https://awsclub-rit.vercel.app/',
   formResponderUrl: null,
