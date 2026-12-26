@@ -88,7 +88,12 @@ export function TeamSection() {
                   src={member.image}
                   alt={`${member.name} — ${member.role}`}
                   loading="lazy"
-                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  style={
+                    member.imagePosition
+                      ? { objectPosition: member.imagePosition }
+                      : undefined
+                  }
+                  className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
                 />
                 <div
                   aria-hidden="true"

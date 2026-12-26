@@ -99,6 +99,14 @@ export function Header() {
 
             <span className="inline-flex items-center gap-1.5 sm:gap-2 min-w-0">
               <img
+                src="/assets/web/club-logo.png"
+                alt="AWS Student Builder Group logo"
+                width={120}
+                height={120}
+                referrerPolicy="no-referrer"
+                className="h-[20px] sm:h-[24px] w-auto object-contain rounded-[4px] bg-white/95 p-0.5 shrink-0"
+              />
+              <img
                 src="/assets/web/aws-white.png"
                 alt="AWS"
                 width={360}

@@ -64,6 +64,15 @@ export function Footer() {
                 </>
               ) : null}
               <img
+                src="/assets/web/club-logo.png"
+                alt="AWS Student Builder Group logo"
+                width={120}
+                height={120}
+                loading="lazy"
+                referrerPolicy="no-referrer"
+                className="h-[22px] w-auto object-contain rounded-[4px] bg-white/95 p-0.5 shrink-0"
+              />
+              <img
                 src="/assets/web/aws-white.png"
                 alt="AWS"
                 width={360}
